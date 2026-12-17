@@ -26,3 +26,15 @@ Suggestion to search for more database, are welcome. To make suggestion, create 
 
 **Thank You**
 <h2 align="right"><img src="https://github.com/mr-mudgal/Password-Breach-Checker/assets/100049039/dcf0239b-838f-41d9-b1c4-71df543ec07d" width="3%""><a href="https://github.com/mr-mudgal">@mr-mudgal</a></h2>
+---
+
+<div align="center">
+
+**⎬coded by⎨ ⌘‣ [Mr. Mudgal](https://github.com/mr-mudgal) | [LinkedIn](https://linkedin.com/in/mr-mudgal)**
+<br>
+*Code with intent. Ship with reliability.*
+<br>
+<br>
+[⬆ Back to Top](#-quantquery)
+
+</div>
